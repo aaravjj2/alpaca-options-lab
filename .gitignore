@@ -110,3 +110,4 @@ node_modules/
 # secret key files
 secrets.yml
 credentials.yml
+keys.env
