@@ -1,0 +1,10 @@
+{
+  "AAPL": {"price": 234.56, "change": 2.34, "change_pct": 1.01},
+  "MSFT": {"price": 432.10, "change": -1.23, "change_pct": -0.28},
+  "GOOGL": {"price": 178.90, "change": 3.45, "change_pct": 1.97},
+  "NVDA": {"price": 145.67, "change": 5.67, "change_pct": 4.05},
+  "TSLA": {"price": 345.78, "change": -8.90, "change_pct": -2.51},
+  "AMZN": {"price": 212.34, "change": 1.56, "change_pct": 0.74},
+  "META": {"price": 567.89, "change": 4.32, "change_pct": 0.77},
+  "AMD": {"price": 145.23, "change": 2.10, "change_pct": 1.47}
+}

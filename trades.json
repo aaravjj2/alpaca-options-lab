@@ -1,0 +1,17 @@
+[
+  {
+    "order_id": "5b6129d9-51d",
+    "symbol": "AAPL",
+    "side": "buy",
+    "quantity": 50,
+    "order_type": "market",
+    "limit_price": null,
+    "stop_price": null,
+    "filled_quantity": 0.0,
+    "filled_price": 0.0,
+    "status": "cancelled",
+    "created_at": "2026-01-04T00:12:28.709748+00:00",
+    "filled_at": null,
+    "commission": 0.0
+  }
+]

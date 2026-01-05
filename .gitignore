@@ -1,0 +1,112 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask environment files
+.env
+.env.*
+.flaskenv
+instance/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# PyCharm
+*.iml
+
+# virtualenv
+venv/
+venv.bak/
+.venv/
+ENV/
+env/
+env.bak/
+
+# macOS
+.DS_Store
+
+# Editor backups
+*~
+*.swp
+
+# Jupyter
+.ipynb_checkpoints
+
+# logs and runtime files
+logs/
+*.log
+*.pid
+*.pid.lock
+
+# compiled C/C++ files
+*.o
+*.a
+*.lib
+
+# SQLite DBs
+*.sqlite3
+
+# AWS / Azure credentials
+.aws/
+.azure/
+
+# node (if any)
+node_modules/
+
+# coverage
+.coverage
+
+# wheel
+*.whl
+
+# secret key files
+secrets.yml
+credentials.yml

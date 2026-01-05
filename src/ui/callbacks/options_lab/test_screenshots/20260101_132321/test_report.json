@@ -1,0 +1,234 @@
+{
+  "timestamp": "2026-01-01T13:23:40.825090",
+  "base_url": "http://localhost:8053",
+  "summary": {
+    "total_tests": 10,
+    "passed": 3,
+    "failed": 7,
+    "errors": 0,
+    "pass_rate": "30.0%"
+  },
+  "results": [
+    {
+      "test_name": "load_main_page",
+      "status": "fail",
+      "duration_ms": 12042.106,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_load_main_page.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "options_lab_tab_exists",
+      "status": "pass",
+      "duration_ms": 26.232,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_options_lab_tab_exists.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "navigate_to_options_lab",
+      "status": "pass",
+      "duration_ms": 1100.312,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_navigate_to_options_lab.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "symbol_input_exists",
+      "status": "fail",
+      "duration_ms": 22.65,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_symbol_input_exists.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "enter_symbol",
+      "status": "fail",
+      "duration_ms": 16.721,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_enter_symbol.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "chain_viewer_loads",
+      "status": "fail",
+      "duration_ms": 2018.5279999999998,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_chain_viewer_loads.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "greeks_display",
+      "status": "fail",
+      "duration_ms": 49.707,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_greeks_display.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "expiration_selector",
+      "status": "fail",
+      "duration_ms": 15.751999999999999,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_expiration_selector.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "no_console_errors",
+      "status": "pass",
+      "duration_ms": 0.008,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_no_console_errors.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "page_responsive",
+      "status": "fail",
+      "duration_ms": 538.187,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_page_responsive.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_load_main_page.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_options_lab_tab_exists.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_navigate_to_options_lab.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_symbol_input_exists.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_enter_symbol.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_chain_viewer_loads.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_greeks_display.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_expiration_selector.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_no_console_errors.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_132321/test_page_responsive.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    }
+  ],
+  "console_messages": [],
+  "network_errors": [],
+  "analysis": {
+    "critical_issues": [
+      "7 tests failed"
+    ],
+    "warnings": [],
+    "recommendations": []
+  }
+}

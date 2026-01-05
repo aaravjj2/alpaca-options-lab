@@ -1,0 +1,13 @@
+dash
+dash-bootstrap-components
+plotly
+pandas
+numpy
+scipy
+scikit-learn
+playwright
+flask
+requests
+pyyaml
+pytest
+pytest-playwright

@@ -1,0 +1,330 @@
+{
+  "timestamp": "2026-01-01T13:30:50.181875",
+  "base_url": "http://localhost:8053",
+  "summary": {
+    "total_tests": 10,
+    "passed": 8,
+    "failed": 2,
+    "errors": 0,
+    "pass_rate": "80.0%"
+  },
+  "results": [
+    {
+      "test_name": "load_main_page",
+      "status": "fail",
+      "duration_ms": 10945.881,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_load_main_page.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    },
+    {
+      "test_name": "options_lab_tab_exists",
+      "status": "pass",
+      "duration_ms": 1463.9979999999998,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_options_lab_tab_exists.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "navigate_to_options_lab",
+      "status": "pass",
+      "duration_ms": 1106.244,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_navigate_to_options_lab.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "symbol_input_exists",
+      "status": "pass",
+      "duration_ms": 16.324,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_symbol_input_exists.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "enter_symbol",
+      "status": "pass",
+      "duration_ms": 525.167,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_enter_symbol.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "chain_viewer_loads",
+      "status": "pass",
+      "duration_ms": 2014.6449999999998,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_chain_viewer_loads.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "greeks_display",
+      "status": "pass",
+      "duration_ms": 78.058,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_greeks_display.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "expiration_selector",
+      "status": "pass",
+      "duration_ms": 14.171,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_expiration_selector.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "no_console_errors",
+      "status": "pass",
+      "duration_ms": 0.01,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_no_console_errors.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test passed"
+    },
+    {
+      "test_name": "page_responsive",
+      "status": "fail",
+      "duration_ms": 571.643,
+      "screenshot_path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_page_responsive.png",
+      "console_errors": [],
+      "network_errors": [],
+      "element_found": false,
+      "message": "Test failed"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_load_main_page.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_options_lab_tab_exists.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_navigate_to_options_lab.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_symbol_input_exists.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_enter_symbol.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_chain_viewer_loads.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_greeks_display.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_expiration_selector.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_no_console_errors.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/home/aarav/Unified-Dashboard/financial_dashboard/tabs/options_lab/test_screenshots/20260101_133029/test_page_responsive.png",
+      "has_content": true,
+      "has_errors_visible": false,
+      "tab_loaded": true,
+      "components_visible": [
+        "chain_viewer",
+        "greeks"
+      ],
+      "issues": []
+    }
+  ],
+  "console_messages": [
+    {
+      "type": "log",
+      "text": "\u2705 162 Dashboard Improvements loaded successfully",
+      "timestamp": "2026-01-01T13:30:30.557834"
+    },
+    {
+      "type": "log",
+      "text": "[e2e_chat_toggle] DISABLED - Dash layout creates FAB button",
+      "timestamp": "2026-01-01T13:30:30.559948"
+    },
+    {
+      "type": "log",
+      "text": "\u2705 Error handler loaded (v2 - no response interception)",
+      "timestamp": "2026-01-01T13:30:30.560193"
+    },
+    {
+      "type": "debug",
+      "text": "[Portfolio Fix] Skipping - not on Portfolio/Unified Dashboard",
+      "timestamp": "2026-01-01T13:30:30.561616"
+    },
+    {
+      "type": "debug",
+      "text": "[Research Lab Fix] Skipping - not on Research Lab",
+      "timestamp": "2026-01-01T13:30:30.562108"
+    },
+    {
+      "type": "log",
+      "text": "\u2705 Duplicate callback warnings suppressed",
+      "timestamp": "2026-01-01T13:30:30.562194"
+    },
+    {
+      "type": "debug",
+      "text": "[Paste] DataTable not found yet, will retry...",
+      "timestamp": "2026-01-01T13:30:30.562450"
+    },
+    {
+      "type": "debug",
+      "text": "[Paste] DataTable paste module loaded",
+      "timestamp": "2026-01-01T13:30:30.562530"
+    },
+    {
+      "type": "log",
+      "text": "\ud83d\ude80 Loading 162 Dashboard Improvements...",
+      "timestamp": "2026-01-01T13:30:31.430530"
+    },
+    {
+      "type": "log",
+      "text": "\ud83d\udce1 Connection Monitor initialized",
+      "timestamp": "2026-01-01T13:30:31.430750"
+    },
+    {
+      "type": "log",
+      "text": "[Hotkeys] Initializing Terminal UX hotkey system...",
+      "timestamp": "2026-01-01T13:30:31.432594"
+    },
+    {
+      "type": "log",
+      "text": "[Hotkeys] Terminal UX initialized",
+      "timestamp": "2026-01-01T13:30:31.432845"
+    },
+    {
+      "type": "warning",
+      "text": "Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently",
+      "timestamp": "2026-01-01T13:30:32.263074"
+    },
+    {
+      "type": "debug",
+      "text": "[Paste] Paste listener attached to DataTable",
+      "timestamp": "2026-01-01T13:30:33.058304"
+    },
+    {
+      "type": "warning",
+      "text": "[GroupMarkerNotSet(crbug.com/242999)!:A0901E0014140000]Automatic fallback to software WebGL has been deprecated. Please use the --enable-unsafe-swiftshader (about:flags#enable-unsafe-swiftshader) flag to opt in to lower security guarantees for trusted content.",
+      "timestamp": "2026-01-01T13:30:33.058378"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x140013b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "timestamp": "2026-01-01T13:30:33.058941"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x140013b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "timestamp": "2026-01-01T13:30:33.119898"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x140013b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+      "timestamp": "2026-01-01T13:30:33.123857"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x140013b200]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+      "timestamp": "2026-01-01T13:30:33.123937"
+    }
+  ],
+  "network_errors": [],
+  "analysis": {
+    "critical_issues": [
+      "2 tests failed"
+    ],
+    "warnings": [],
+    "recommendations": []
+  }
+}
