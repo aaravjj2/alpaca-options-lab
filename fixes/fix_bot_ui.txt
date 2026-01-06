@@ -1,0 +1,64 @@
+
+# Add to Strategy workspace or create new Bots workspace
+# Location: src/ui/layouts/bots_workspace.py (NEW FILE)
+
+from dash import html, dcc, callback, Input, Output, State
+import dash_bootstrap_components as dbc
+from src.bots.enhanced_bot_system import bot_manager
+
+def create_bots_workspace():
+    """Create the Bots workspace layout."""
+    return html.Div([
+        html.H2("🤖 Automated Trading Bots", style={'color': '#FFFFFF', 'marginBottom': '20px'}),
+        
+        # Bot creation section
+        html.Div([
+            html.H4("Create New Bot", style={'color': '#FFFFFF', 'marginBottom': '10px'}),
+            html.Div([
+                dcc.Dropdown(
+                    id='bot-strategy-dropdown',
+                    options=[
+                        {'label': '🎯 Iron Condor Bot', 'value': 'iron_condor'},
+                        {'label': '📈 ML Momentum Bot', 'value': 'ml_momentum'},
+                        {'label': '⚡ Volatility Arbitrage Bot', 'value': 'vol_arb'}
+                    ],
+                    placeholder='Select Strategy Type',
+                    style={'width': '300px', 'display': 'inline-block', 'marginRight': '10px'}
+                ),
+                dcc.Input(
+                    id='bot-ticker-input',
+                    type='text',
+                    placeholder='Ticker (e.g., SPY)',
+                    style={'width': '150px', 'display': 'inline-block', 'marginRight': '10px'}
+                ),
+                html.Button(
+                    'Create Bot',
+                    id='create-bot-btn',
+                    n_clicks=0,
+                    style={
+                        'padding': '8px 20px',
+                        'backgroundColor': '#4caf50',
+                        'color': 'white',
+                        'border': 'none',
+                        'borderRadius': '4px',
+                        'cursor': 'pointer'
+                    }
+                )
+            ], style={'marginBottom': '20px'})
+        ], style={'padding': '20px', 'backgroundColor': '#2a2a2a', 'borderRadius': '8px', 'marginBottom': '20px'}),
+        
+        # Active bots display
+        html.Div([
+            html.H4("Active Bots", style={'color': '#FFFFFF', 'marginBottom': '10px'}),
+            html.Div(id='bot-cards-container', children=[])
+        ], style={'marginBottom': '20px'}),
+        
+        # Bot performance chart
+        html.Div([
+            html.H4("Bot Performance", style={'color': '#FFFFFF', 'marginBottom': '10px'}),
+            dcc.Graph(id='bot-performance-chart')
+        ]),
+        
+        # Auto-refresh
+        dcc.Interval(id='bot-refresh-interval', interval=10000, n_intervals=0)
+    ], style={'padding': '20px'})

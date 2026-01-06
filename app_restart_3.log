@@ -1,0 +1,516 @@
+nohup: ignoring input
+WARNING:financial_dashboard.engines.news.hybrid_client:📊 HeadlineSentimentAnalyzer: No NLP library, using keyword-based
+📁 Loading environment from: /home/aarav/alpaca-options-lab/.env
+🔑 Loaded 5 environment variables
+🔑 Using ALPACA key: PK782349...
+📡 Data Sources: Finnhub ❌ | NewsAPI ❌ | FinViz ✅
+🎛️ Using Consolidated 4-Tab Layout
+ℹ️  [90m[23:21:33.775][0m [32m[INFO    ][0m [34m[root                ][0m 📋 System logger initialized: /home/aarav/alpaca-options-lab/financial_dashboard/reports/logs/system.log
+ℹ️  [90m[23:21:33.776][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔬 Running Golden Vector startup checks...
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════ GOLDEN VECTORS ═══════════════
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_CALL: 10.4506 (expected 10.4506, diff=0.000016)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_PUT: 5.5735 (expected 5.5735, diff=0.000026)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ITM_CALL: 17.6630 (expected 17.6630, diff=0.000046)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_OTM_CALL: 5.0912 (expected 5.0912, diff=0.000022)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ PUT_CALL_PARITY: 4.8771 (expected 4.8771, diff=0.000042)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ ZERO_VOL_ITM: 10.0000 (expected 10.0000, diff=0.000000)
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════════════════════════════════════
+ℹ️  [90m[23:21:33.777][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Math Integrity: PASS (6/6 tests passed)
+
+📋 Registering Callbacks...
+  ✅ Base callbacks registered
+ℹ️  [90m[23:21:33.807][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ AI Automation callbacks registered (100+ improvements)
+ℹ️  [90m[23:21:33.807][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Enhanced callbacks registered successfully
+  ✅ Enhanced callbacks registered
+ℹ️  [90m[23:21:33.815][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ System status callbacks registered
+  ✅ System status callbacks registered
+ℹ️  [90m[23:21:33.817][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Strategy Engine callbacks registered
+  ✅ Strategy engine callbacks registered
+  ⚠️ ML Forecast: No module named 'engines.ml'
+  ⚠️ Trade Ops: No module named 'engines.execution'
+  ✅ Phase 3 callbacks registered
+  ✅ Phase 3 extra callbacks registered
+  ✅ Deep-Tech Stack callbacks registered
+  ✅ Research Lab callbacks registered
+DEBUG: Loading callbacks.py from /home/aarav/alpaca-options-lab/financial_dashboard/callback_registry.py
+ℹ️  [90m[23:21:33.823][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m UX callbacks registered successfully
+  ✅ UX callbacks registered
+  ✅ Command Palette callbacks registered
+ℹ️  [90m[23:21:33.827][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Scanner workspace callbacks registered
+  ✅ Scanner Workspace callbacks registered
+  ✅ Options Bots callbacks registered
+
+🔧 Applying Production Enhancements...
+ℹ️  [90m[23:21:33.828][0m [32m[INFO    ][0m [34m[src.bots.enhanced_bo][0m ✅ Enhanced bot callbacks registered
+  ✅ Enhanced bot system integrated
+ℹ️  [90m[23:21:33.828][0m [32m[INFO    ][0m [34m[src.ui.callbacks.enh][0m ✅ Enhanced UI callbacks registered
+ℹ️  [90m[23:21:33.829][0m [32m[INFO    ][0m [34m[src.ui.components.ev][0m [SYSTEM] CallbackSystem: Enhanced UI callbacks registered
+  ✅ Enhanced UI callbacks registered
+  ✅ Health monitoring enabled
+
+📰 News Client: HybridNewsClient
+
+🔬 Running Golden Vector Tests...
+ℹ️  [90m[23:21:33.829][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔬 Running Golden Vector startup checks...
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════ GOLDEN VECTORS ═══════════════
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_CALL: 10.4506 (expected 10.4506, diff=0.000016)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_PUT: 5.5735 (expected 5.5735, diff=0.000026)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ITM_CALL: 17.6630 (expected 17.6630, diff=0.000046)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_OTM_CALL: 5.0912 (expected 5.0912, diff=0.000022)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ PUT_CALL_PARITY: 4.8771 (expected 4.8771, diff=0.000042)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ ZERO_VOL_ITM: 10.0000 (expected 10.0000, diff=0.000000)
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════════════════════════════════════
+ℹ️  [90m[23:21:33.830][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Math Integrity: PASS (6/6 tests passed)
+
+╔══════════════════════════════════════════════════════════════╗
+║            🦙 ALPACA OPTIONS LAB - STARTING UP 🦙              ║
+╠══════════════════════════════════════════════════════════════╣
+║  URL:     http://localhost:8053                              ║
+║  Host:    0.0.0.0                                            ║
+║  Debug:   False                                            ║
+╠══════════════════════════════════════════════════════════════╣
+║  WORKSPACES:                                                 ║
+║    📡 Scanner  - Sentiment & News Feeds                      ║
+║    📊 Strategy - Options Chain & Greeks                      ║
+║    ⚙️  Command  - Positions & Risk                           ║
+║    🔧 Admin    - System Health & Logs                        ║
+╠══════════════════════════════════════════════════════════════╣
+║  FEATURES:                                                   ║
+║    • Real-time Options Chain Viewer                          ║
+║    • Greeks Calculator & IV Surface                          ║
+║    • Strategy Builder (Iron Condor, Spreads)                 ║
+║    • AI-Powered Recommendations                              ║
+║    • ML Price & Volatility Forecasting                       ║
+║    • Risk Management & Position Tracking                     ║
+║    • Self-Healing Data Layer (Circuit Breakers)              ║
+╠══════════════════════════════════════════════════════════════╣
+║  KEYBOARD SHORTCUTS:                                         ║
+║    Ctrl+K     - Command Palette                              ║
+║    Ctrl+1-4   - Switch Workspaces                            ║
+║    Ctrl+R     - Refresh Data                                 ║
+║    ?          - Show Help                                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+Dash is running on http://0.0.0.0:8053/
+
+ℹ️  [90m[23:21:33.831][0m [32m[INFO    ][0m [34m[dash.dash           ][0m Dash is running on http://0.0.0.0:8053/
+
+ * Serving Flask app 'run'
+ * Debug mode: off
+ℹ️  [90m[23:21:33.836][0m [32m[INFO    ][0m [34m[werkzeug            ][0m [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8053
+ * Running on http://172.23.87.119:8053
+ℹ️  [90m[23:21:33.836][0m [32m[INFO    ][0m [34m[werkzeug            ][0m [33mPress CTRL+C to quit[0m
+❌ [90m[23:21:33.842][0m [31m[ERROR   ][0m [34m[run                 ][0m [31mException on /strategy [GET][0m
+ℹ️  [90m[23:21:33.847][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:33] "[35m[1mGET /strategy HTTP/1.1[0m" 500 -
+ℹ️  [90m[23:21:33.851][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:33] "GET /ml_integration_lab HTTP/1.1" 200 -
+ℹ️  [90m[23:21:33.855][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:33] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:21:34.458][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:34] "GET /scanner HTTP/1.1" 200 -
+ℹ️  [90m[23:21:34.460][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:34] "GET /strategy HTTP/1.1" 200 -
+ℹ️  [90m[23:21:34.463][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:34] "GET /ml_integration_lab HTTP/1.1" 200 -
+ℹ️  [90m[23:21:34.464][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:34] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:21:35.067][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:35] "GET /scanner HTTP/1.1" 200 -
+ℹ️  [90m[23:21:35.072][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:35] "GET /strategy HTTP/1.1" 200 -
+ℹ️  [90m[23:21:35.075][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:35] "GET /ml_integration_lab HTTP/1.1" 200 -
+ℹ️  [90m[23:21:35.080][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:35] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.234][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.255][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.256][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.257][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.257][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.258][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.258][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.262][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.264][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.273][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.274][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.274][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.276][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.276][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.277][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.278][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.280][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.283][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.285][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.288][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.289][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.291][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.295][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/deps/polyfill@7.v3_3_0m1764481443.12.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.296][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/plotly_cloud/cloud_devtools.v0_1_0m1767293099.css HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.297][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/deps/react-dom@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.298][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/deps/react@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.300][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/deps/prop-types@15.v3_3_0m1764481443.8.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.303][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash_bootstrap_components/_components/dash_bootstrap_components.v2_0_4m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.304][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.305][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash_tvlwc/dash_tvlwc.v0_1_1m1767318416.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.306][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.308][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.310][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.314][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.322][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.322][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.322][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.324][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.325][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.325][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.332][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.332][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.335][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.335][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.335][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.336][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.339][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.341][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.342][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.343][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.344][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.347][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.348][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.352][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.353][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.355][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.355][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-datepicker.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.358][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-dropdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.361][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-highlight.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.361][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-graph.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.362][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-markdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.367][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-mathjax.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.368][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-slider.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.372][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/async-upload.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.376][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.376][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/html/dash_html_components.v3_0_5m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.378][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dcc/dash_core_components.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.379][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dash_table/async-export.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.380][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/plotly/package_data/plotly.v6_5_0m1764481438.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.389][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dash_table/async-table.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.393][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dash_table/async-highlight.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:50.403][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:50] "GET /_dash-component-suites/dash/dash_table/bundle.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:21:51.273][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:51] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:21:51.273][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:51] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:21:51.299][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:51] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[23:21:51.351][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:51] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[23:21:53.273][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:21:55.276][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:21:57.289][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:21:59.293][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:21:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.915][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.933][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.934][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.934][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.935][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.935][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.936][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.941][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.942][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.942][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.943][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.944][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.945][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.951][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.951][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.952][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.952][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.954][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.955][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.956][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.958][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.959][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.961][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/plotly_cloud/cloud_devtools.v0_1_0m1767293099.css HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.965][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash/deps/polyfill@7.v3_3_0m1764481443.12.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.969][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash/deps/react@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.970][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash/deps/prop-types@15.v3_3_0m1764481443.8.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.971][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash/deps/react-dom@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.972][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash_bootstrap_components/_components/dash_bootstrap_components.v2_0_4m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.974][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /_dash-component-suites/dash_tvlwc/dash_tvlwc.v0_1_1m1767318416.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.977][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.978][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.980][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.981][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.987][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.989][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.990][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.991][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.993][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.996][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:52.998][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:52] "GET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.001][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.001][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.003][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.004][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.007][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.007][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.007][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.015][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.016][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.017][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.017][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.018][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.019][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.022][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.024][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.026][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.027][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-datepicker.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.028][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-dropdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.029][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-graph.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.034][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-highlight.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.038][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-markdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.041][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-slider.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.042][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-upload.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/async-mathjax.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.046][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/dash_core_components.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.049][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.051][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/plotly/package_data/plotly.v6_5_0m1764481438.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.052][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/html/dash_html_components.v3_0_5m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.055][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dash_table/async-export.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.062][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dash_table/async-table.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.068][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dash_table/async-highlight.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.070][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-component-suites/dash/dash_table/bundle.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.938][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.939][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:24:53.971][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:53] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[23:24:54.015][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:54] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[23:24:55.939][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:24:57.945][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:24:59.960][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:25:01.966][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:25:03.971][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:25:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:25:05.976][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:25:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.893][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.912][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.912][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.913][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.918][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.919][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.920][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.921][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.923][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.923][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.926][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.926][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.927][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.928][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.933][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.934][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.934][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.934][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.935][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.937][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/plotly_cloud/cloud_devtools.v0_1_0m1767293099.css HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.938][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/deps/polyfill@7.v3_3_0m1764481443.12.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.940][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/deps/react@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.941][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/deps/react-dom@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.942][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/deps/prop-types@15.v3_3_0m1764481443.8.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.944][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash_tvlwc/dash_tvlwc.v0_1_1m1767318416.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.945][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash_bootstrap_components/_components/dash_bootstrap_components.v2_0_4m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.950][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.952][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.954][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.955][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.955][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.956][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.960][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.963][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.968][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.974][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.975][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.975][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.978][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.978][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.979][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.983][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.984][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.985][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.986][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.988][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.989][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.990][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.992][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.992][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.996][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.996][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.997][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:00.999][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:00] "GET /_dash-component-suites/dash/dcc/async-datepicker.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.000][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-dropdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.003][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-graph.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.005][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-highlight.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.007][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-markdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.009][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-mathjax.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.010][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-slider.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.012][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/async-upload.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.014][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/dash_core_components.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.016][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.018][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/html/dash_html_components.v3_0_5m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.019][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dash_table/async-export.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.020][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/plotly/package_data/plotly.v6_5_0m1764481438.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.026][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dash_table/async-table.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.030][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dash_table/async-highlight.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.033][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-component-suites/dash/dash_table/bundle.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.827][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.828][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.865][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[23:27:01.889][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:01] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[23:27:03.828][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:05.832][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.047][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.069][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.069][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.069][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.070][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.070][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.070][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.076][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.076][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.077][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.079][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.081][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.082][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.084][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.084][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.085][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.086][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.087][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.096][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.097][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.097][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.097][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.102][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/deps/polyfill@7.v3_3_0m1764481443.12.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.103][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/plotly_cloud/cloud_devtools.v0_1_0m1767293099.css HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.105][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/deps/react@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.107][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/deps/react-dom@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.108][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/deps/prop-types@15.v3_3_0m1764481443.8.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.111][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash_tvlwc/dash_tvlwc.v0_1_1m1767318416.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.112][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash_bootstrap_components/_components/dash_bootstrap_components.v2_0_4m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.114][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.115][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.122][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.124][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.127][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.128][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.140][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.140][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.141][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.142][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.142][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.142][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.152][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.152][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.152][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.155][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.156][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.159][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.160][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.162][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.164][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.164][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.165][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.168][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-datepicker.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.170][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-dropdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.172][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.173][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-graph.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.176][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-highlight.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.177][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-markdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.178][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-mathjax.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.180][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-slider.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.181][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/async-upload.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.182][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/dash_core_components.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.205][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.207][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/plotly/package_data/plotly.v6_5_0m1764481438.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.210][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/html/dash_html_components.v3_0_5m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.211][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dash_table/async-export.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.212][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dash_table/async-table.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.219][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dash_table/async-highlight.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:21.220][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:21] "GET /_dash-component-suites/dash/dash_table/bundle.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:22.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:22] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:22.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:22] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:22.074][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:22] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[23:27:22.108][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:22] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[23:27:24.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:26.049][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:28.056][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.855][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.869][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.870][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.870][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.871][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.871][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.872][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.877][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.877][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.880][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.885][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.888][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.888][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.889][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.890][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.892][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.894][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.895][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.896][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.898][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.899][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.900][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.901][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/plotly_cloud/cloud_devtools.v0_1_0m1767293099.css HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.904][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/deps/polyfill@7.v3_3_0m1764481443.12.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.905][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/deps/react@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.905][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/deps/react-dom@18.v3_3_0m1764481443.3.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.907][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/deps/prop-types@15.v3_3_0m1764481443.8.1.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.910][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash_bootstrap_components/_components/dash_bootstrap_components.v2_0_4m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash_tvlwc/dash_tvlwc.v0_1_1m1767318416.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.913][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.915][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.916][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.917][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.918][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.921][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.925][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.926][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.926][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.928][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.938][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.939][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.939][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.940][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.941][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.942][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.946][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.947][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.948][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.948][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.950][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.951][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.957][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.958][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.958][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.959][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.959][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.960][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-datepicker.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.964][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-dropdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.965][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-graph.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.967][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-highlight.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.968][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-markdown.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.968][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-mathjax.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.971][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-slider.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.973][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/async-upload.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.975][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/dash_core_components-shared.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.975][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dcc/dash_core_components.v3_3_0m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.977][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/plotly/package_data/plotly.v6_5_0m1764481438.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.981][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/html/dash_html_components.v3_0_5m1764481443.min.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.982][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dash_table/async-export.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.982][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dash_table/async-table.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.991][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dash_table/async-highlight.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:46.994][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:46] "GET /_dash-component-suites/dash/dash_table/bundle.v6_0_5m1764481443.js HTTP/1.1" 200 -
+ℹ️  [90m[23:27:47.745][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:47] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:47.746][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:47] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[23:27:47.768][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:47] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[23:27:47.810][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:47] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[23:27:49.728][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:51.732][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[23:27:53.741][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:27:53] "GET /api/options/ready HTTP/1.1" 200 -
+❌ [90m[23:28:01.913][0m [31m[ERROR   ][0m [34m[run                 ][0m [31mException on /_dash-update-component [POST][0m
+ℹ️  [90m[23:28:01.917][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [05/Jan/2026 23:28:01] "[35m[1mPOST /_dash-update-component HTTP/1.1[0m" 500 -

@@ -1,0 +1,17 @@
+# Ignore test screenshots and large binary artifacts
+test_screenshots/
+*.tar.gz
+unsorted_root/*.tar.gz
+financial_dashboard/cache_price/*.db*
+*.sqlite3
+*.db
+.env
+keys.env
+# Python envs
+.venv
+__pycache__/
+*.py[cod]
+# OS files
+.DS_Store
+venv/
+.env.local

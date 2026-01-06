@@ -1,0 +1,74 @@
+
+# Add to admin workspace layout (src/ui/layouts/admin_workspace.py or equivalent)
+
+html.Div([
+    html.H4("📋 Event Queue", style={'color': '#FFFFFF', 'marginBottom': '10px'}),
+    html.Div(
+        id='admin-event-queue-container',
+        children=[],
+        style={
+            'maxHeight': '300px',
+            'overflowY': 'auto',
+            'padding': '10px',
+            'backgroundColor': '#2a2a2a',
+            'borderRadius': '8px'
+        }
+    ),
+    dcc.Interval(
+        id='admin-event-queue-interval',
+        interval=5000,  # Update every 5 seconds
+        n_intervals=0
+    )
+], style={'marginTop': '20px'})
+
+# Add callback
+from collections import deque
+
+# Global event queue (in production, use Redis or database)
+event_queue = deque(maxlen=50)
+
+def log_event(event_type, message, severity='INFO'):
+    """Log an event to the queue."""
+    import datetime
+    event_queue.append({
+        'timestamp': datetime.datetime.now().isoformat(),
+        'type': event_type,
+        'message': message,
+        'severity': severity
+    })
+
+@callback(
+    Output('admin-event-queue-container', 'children'),
+    [Input('admin-event-queue-interval', 'n_intervals')],
+    prevent_initial_call=False
+)
+def update_event_queue(n_intervals):
+    if not event_queue:
+        return html.P("No events", style={'color': '#6b7280', 'textAlign': 'center'})
+    
+    severity_colors = {
+        'CRITICAL': '#ef4444',
+        'ERROR': '#f97316',
+        'WARNING': '#eab308',
+        'INFO': '#3b82f6',
+        'DEBUG': '#6b7280'
+    }
+    
+    return [
+        html.Div([
+            html.Span(
+                event['timestamp'].split('T')[1][:8],
+                style={'color': '#9ca3af', 'fontSize': '12px', 'marginRight': '10px'}
+            ),
+            html.Span(
+                event['type'],
+                style={
+                    'color': severity_colors.get(event['severity'], '#3b82f6'),
+                    'fontWeight': 'bold',
+                    'marginRight': '10px'
+                }
+            ),
+            html.Span(event['message'], style={'color': '#d1d5db'})
+        ], style={'marginBottom': '8px', 'paddingBottom': '8px', 'borderBottom': '1px solid #374151'})
+        for event in list(event_queue)[-20:][::-1]  # Show last 20, newest first
+    ]

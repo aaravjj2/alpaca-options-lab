@@ -1,0 +1,47 @@
+symbol: Load Chain Po Clauto-Refresh (308) [x | STAB UX
+Paper O Live
+
+Strategy Workspace
+NA sy P: Gam wo @
+Options chain analysis & strategy construction
+ul IV RANK / EXPECTED MOVE @ MAX PAIN cf P/C RATIO
+45% +$12.50 $448 0.85
+Percentile 2e% Friday Exp bulsh Bias
+| a @ Builder 9 En Al Forecast
+
+/~ Options Chain Viewer
+
+Expiration Date:
+
+Filter:
+
+@ar Om
+
+iil Click 'Load Chain to fetch options data
+Hockey
+
+ESSER Commend
+Eaer§ Admin
+
+md Paicrte
+
+EE Buy Tickct
+anee! Al
+
+nes
+
+Calls == Puts Ol:-+ P/CRatio:-= Max Pain: ==
+
+| Greeks Analysis
+
+Delta Gamma Theta Vega
+
+0.00 0.00 0.00 0.00
+SBxposure Per $1 Move Dally Decay Per tm1v
+80 $0 $0/day $0
+
+(& IV Surface
+
+Views
+@ 20 surface. OSkew Chart © Term Structure
+

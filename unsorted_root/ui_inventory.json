@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "generated": "2026-01-02",
+    "version": "1.0.0",
+    "description": "UI Component Inventory for Alpaca Options Lab - Week 1 Baseline",
+    "framework": "Dash/Plotly with dash-bootstrap-components"
+  },
+  "workspaces": {
+    "scanner": {
+      "file": "src/ui/layouts/scanner_workspace.py",
+      "primary_selectors": {
+        "workspace_root": "#scanner-workspace",
+        "hype_gauges": "[data-component='hype-gauge']",
+        "price_chart": "#scanner-price-chart",
+        "pattern_alerts": "#scanner-pattern-alerts",
+        "news_feed": "#scanner-news-feed",
+        "symbol_dropdown": "#scanner-symbol-dropdown"
+      },
+      "components": [
+        {
+          "name": "Hype Gauge Card",
+          "type": "dbc.Card",
+          "function": "create_hype_gauge",
+          "file": "src/ui/layouts/scanner_workspace.py:125",
+          "stable_selector": "[data-test-id^='hype-gauge-']",
+          "description": "Real-time sentiment score gauge with indicator chart",
+          "interactive": false
+        },
+        {
+          "name": "Price Chart",
+          "type": "dcc.Graph",
+          "id": "scanner-price-chart",
+          "file": "src/ui/layouts/scanner_workspace.py:418",
+          "stable_selector": "#scanner-price-chart",
+          "description": "Main price chart with technical overlays",
+          "interactive": true,
+          "callbacks": ["update_scanner_chart"]
+        },
+        {
+          "name": "Pattern Alerts Panel",
+          "type": "dbc.CardBody",
+          "id": "scanner-pattern-alerts",
+          "file": "src/ui/layouts/scanner_workspace.py:431",
+          "stable_selector": "#scanner-pattern-alerts",
+          "description": "Live pattern detection alerts",
+          "interactive": false
+        },
+        {
+          "name": "News Feed Panel",
+          "type": "dbc.CardBody",
+          "id": "scanner-news-feed",
+          "file": "src/ui/layouts/scanner_workspace.py:447",
+          "stable_selector": "#scanner-news-feed",
+          "description": "Live news headlines and sentiment",
+          "interactive": true
+        }
+      ]
+    },
+    "strategy": {
+      "file": "src/ui/layouts/workspaces.py",
+      "primary_selectors": {
+        "workspace_root": "#strategy-workspace",
+        "chain_viewer": "#chain-viewer-placeholder",
+        "greeks_panel": "#greeks-panel-placeholder",
+        "iv_panel": "#iv-panel-placeholder",
+        "strategy_builder": "#builder-placeholder",
+        "ml_panel": "#ml-placeholder",
+        "forecast_panel": "#forecast-placeholder"
+      },
+      "components": [
+        {
+          "name": "Options Chain Viewer",
+          "type": "html.Div",
+          "id": "chain-viewer-placeholder",
+          "file": "src/ui/layouts/workspaces.py:878",
+          "stable_selector": "#chain-viewer-placeholder",
+          "description": "Live options chain with bid/ask/Greeks",
+          "interactive": true,
+          "callbacks": ["update_chain_data"]
+        },
+        {
+          "name": "Greeks Panel",
+          "type": "html.Div",
+          "id": "greeks-panel-placeholder",
+          "file": "src/ui/layouts/workspaces.py:880",
+          "stable_selector": "#greeks-panel-placeholder",
+          "description": "Greeks calculator and visualizations",
+          "interactive": true
+        },
+        {
+          "name": "IV Surface Panel",
+          "type": "html.Div",
+          "id": "iv-panel-placeholder",
+          "file": "src/ui/layouts/workspaces.py:882",
+          "stable_selector": "#iv-panel-placeholder",
+          "description": "3D implied volatility surface",
+          "interactive": true
+        },
+        {
+          "name": "Strategy Builder",
+          "type": "html.Div",
+          "id": "builder-placeholder",
+          "file": "src/ui/layouts/workspaces.py:884",
+          "stable_selector": "#builder-placeholder",
+          "description": "Multi-leg strategy construction tool",
+          "interactive": true,
+          "callbacks": ["update_strategy_legs", "calculate_strategy_payoff"]
+        },
+        {
+          "name": "Strategy Builder Card",
+          "type": "dbc.Card",
+          "function": "create_strategy_builder_card",
+          "file": "src/ui/callbacks/options_lab/strategy_builder_pro.py:487",
+          "stable_selector": "[data-test-id='strategy-builder-card']",
+          "children": [
+            {
+              "name": "Strategy Legs Editor",
+              "id": "strategy-legs-editor",
+              "stable_selector": "#strategy-legs-editor"
+            },
+            {
+              "name": "Strategy Results Area",
+              "id": "strategy-results-area",
+              "stable_selector": "#strategy-results-area"
+            }
+          ]
+        },
+        {
+          "name": "ML Recommendations Panel",
+          "type": "html.Div",
+          "id": "ml-placeholder",
+          "file": "src/ui/layouts/workspaces.py:886",
+          "stable_selector": "#ml-placeholder",
+          "description": "AI-powered trade recommendations",
+          "interactive": true
+        },
+        {
+          "name": "AI Recommendations Container",
+          "type": "html.Div",
+          "id": "ai-recs-container",
+          "file": "src/ui/layouts/workspaces.py:826",
+          "stable_selector": "#ai-recs-container",
+          "description": "Container for AI recommendation cards"
+        }
+      ]
+    },
+    "command": {
+      "file": "src/ui/layouts/workspaces.py",
+      "primary_selectors": {
+        "workspace_root": "#command-workspace",
+        "positions_panel": "#positions-placeholder",
+        "risk_panel": "#risk-placeholder",
+        "flow_panel": "#flow-placeholder",
+        "trade_ops": "#tradeops-placeholder"
+      },
+      "components": [
+        {
+          "name": "Positions Panel",
+          "type": "html.Div",
+          "id": "positions-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1005",
+          "stable_selector": "#positions-placeholder",
+          "description": "Live positions tracker with P&L",
+          "interactive": true
+        },
+        {
+          "name": "Risk Dashboard",
+          "type": "html.Div",
+          "id": "risk-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1007",
+          "stable_selector": "#risk-placeholder",
+          "description": "Portfolio risk metrics and scenarios",
+          "interactive": true
+        },
+        {
+          "name": "Options Flow Panel",
+          "type": "html.Div",
+          "id": "flow-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1009",
+          "stable_selector": "#flow-placeholder",
+          "description": "Unusual options activity stream",
+          "interactive": true
+        },
+        {
+          "name": "Trade Operations",
+          "type": "html.Div",
+          "id": "tradeops-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1011",
+          "stable_selector": "#tradeops-placeholder",
+          "description": "Order management and execution",
+          "interactive": true
+        },
+        {
+          "name": "Portfolio Greeks Card",
+          "type": "html.Div",
+          "id": "portfolio-greeks-card",
+          "file": "src/ui/callbacks/options_lab/monitoring_alerts.py:598",
+          "stable_selector": "#portfolio-greeks-card",
+          "description": "Aggregated portfolio Greeks display"
+        },
+        {
+          "name": "Alerts Panel",
+          "type": "html.Div",
+          "id": "alerts-panel",
+          "file": "src/ui/callbacks/options_lab/monitoring_alerts.py:601",
+          "stable_selector": "#alerts-panel",
+          "description": "System and trading alerts"
+        },
+        {
+          "name": "Earnings Calendar Card",
+          "type": "html.Div",
+          "id": "earnings-calendar-card",
+          "file": "src/ui/callbacks/options_lab/monitoring_alerts.py:607",
+          "stable_selector": "#earnings-calendar-card",
+          "description": "Upcoming earnings events"
+        },
+        {
+          "name": "Watchlist Panel",
+          "type": "html.Div",
+          "id": "watchlist-panel",
+          "file": "src/ui/callbacks/options_lab/monitoring_alerts.py:610",
+          "stable_selector": "#watchlist-panel",
+          "description": "Custom watchlist tracker"
+        }
+      ]
+    },
+    "admin": {
+      "file": "src/ui/layouts/workspaces.py",
+      "primary_selectors": {
+        "workspace_root": "#admin-workspace",
+        "status_panel": "#status-placeholder",
+        "research_panel": "#research-placeholder"
+      },
+      "components": [
+        {
+          "name": "System Status Panel",
+          "type": "html.Div",
+          "id": "status-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1304",
+          "stable_selector": "#status-placeholder",
+          "description": "API health and system monitoring",
+          "interactive": true
+        },
+        {
+          "name": "Research Lab Panel",
+          "type": "html.Div",
+          "id": "research-placeholder",
+          "file": "src/ui/layouts/workspaces.py:1306",
+          "stable_selector": "#research-placeholder",
+          "description": "Backtesting and research tools",
+          "interactive": true
+        },
+        {
+          "name": "Backtest Results Area",
+          "type": "html.Div",
+          "id": "backtest-results-area",
+          "file": "src/ui/callbacks/options_lab/backtest_engine.py:691",
+          "stable_selector": "#backtest-results-area",
+          "description": "Backtest output and metrics"
+        },
+        {
+          "name": "Screener Results Area",
+          "type": "html.Div",
+          "id": "screener-results-area",
+          "file": "src/ui/callbacks/options_lab/monitoring_alerts.py:586",
+          "stable_selector": "#screener-results-area",
+          "description": "Options screener results table"
+        }
+      ]
+    }
+  },
+  "shared_components": {
+    "charting": {
+      "file": "src/ui/components/charting.py",
+      "components": [
+        {
+          "name": "TradingView Chart Component",
+          "type": "Tvlwc / dcc.Graph",
+          "function": "create_tv_chart",
+          "file": "src/ui/components/charting.py:441",
+          "stable_selector": "[data-component='tv-chart']",
+          "description": "High-performance candlestick chart",
+          "interactive": true,
+          "notes": "Currently using Plotly fallback due to dash-tvlwc bug"
+        }
+      ]
+    },
+    "flow_feed": {
+      "file": "src/ui/components/flow_feed.py",
+      "components": [
+        {
+          "name": "Flow Feed Component",
+          "description": "Unusual options activity feed",
+          "stable_selector": "[data-component='flow-feed']"
+        }
+      ]
+    }
+  },
+  "keyboard_shortcuts": {
+    "global": [
+      {"key": "Ctrl+K", "action": "Open Command Palette", "selector": "#command-palette"},
+      {"key": "Ctrl+1", "action": "Switch to Scanner Workspace", "target": "#scanner-workspace"},
+      {"key": "Ctrl+2", "action": "Switch to Strategy Workspace", "target": "#strategy-workspace"},
+      {"key": "Ctrl+3", "action": "Switch to Command Workspace", "target": "#command-workspace"},
+      {"key": "Ctrl+4", "action": "Switch to Admin Workspace", "target": "#admin-workspace"},
+      {"key": "Ctrl+R", "action": "Refresh Data", "implementation": "hotkeys.js"},
+      {"key": "?", "action": "Show Help", "implementation": "hotkeys.js"}
+    ]
+  },
+  "testing_notes": {
+    "playwright_selectors": [
+      "All components with 'id' attributes are accessible via #id",
+      "New data-test-id attributes will be added for fragile elements",
+      "Prefer data-test-id over class-based selectors for stability"
+    ],
+    "known_fragilities": [
+      "Dynamic card generation in AI recs needs stable test ids",
+      "Chart loading states may cause timing issues in tests",
+      "Placeholder divs are replaced dynamically - use waitForSelector"
+    ]
+  }
+}

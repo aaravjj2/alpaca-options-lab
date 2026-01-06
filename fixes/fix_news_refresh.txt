@@ -1,0 +1,56 @@
+
+# Add to src/ui/layouts/scanner_workspace.py around line 400
+
+html.Div([
+    html.H4("📰 News Feed", style={'color': COLORS['text'], 'marginBottom': '10px'}),
+    html.Button(
+        "Refresh",
+        id='scanner-news-refresh-btn',
+        n_clicks=0,
+        style={
+            'padding': '6px 16px',
+            'backgroundColor': COLORS['accent'],
+            'color': 'white',
+            'border': 'none',
+            'borderRadius': '4px',
+            'cursor': 'pointer',
+            'marginBottom': '10px'
+        }
+    ),
+    html.Div(id='scanner-news-feed-container', children=[
+        html.P("Click Refresh to load news", style={'color': COLORS['text_muted']})
+    ])
+], style={'marginTop': '20px'})
+
+# Add callback
+@callback(
+    Output('scanner-news-feed-container', 'children'),
+    [Input('scanner-news-refresh-btn', 'n_clicks')],
+    [State('scanner-ticker-input', 'value')],
+    prevent_initial_call=True
+)
+def refresh_scanner_news(n_clicks, ticker):
+    if not ticker:
+        ticker = 'SPY'
+    
+    from financial_dashboard.engines.news import get_news_client
+    news_client = get_news_client()
+    
+    if news_client:
+        articles = news_client.fetch_news(ticker, limit=10)
+        return [
+            html.Div([
+                html.A(
+                    article.get('title', 'No title'),
+                    href=article.get('url', '#'),
+                    target='_blank',
+                    style={'color': COLORS['accent'], 'textDecoration': 'none'}
+                ),
+                html.P(
+                    f"{article.get('source', 'Unknown')} - {article.get('published', '')}",
+                    style={'fontSize': '12px', 'color': COLORS['text_muted'], 'marginBottom': '10px'}
+                )
+            ]) for article in articles[:10]
+        ]
+    else:
+        return html.P("News client unavailable", style={'color': COLORS['text_muted']})

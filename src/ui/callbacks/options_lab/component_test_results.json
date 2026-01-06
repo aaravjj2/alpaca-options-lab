@@ -1,0 +1,51 @@
+{
+  "timestamp": "2026-01-01T13:20:58.682480",
+  "total_tests": 90,
+  "passed": 76,
+  "failed": 2,
+  "errors": 12,
+  "pass_rate": "84.4%",
+  "duration_seconds": 2.000904,
+  "results_by_component": {
+    "enhanced_chain": {
+      "passed": 3,
+      "failed": 1,
+      "errors": 6
+    },
+    "advanced_greeks": {
+      "passed": 3,
+      "failed": 0,
+      "errors": 6
+    },
+    "vol_surface": {
+      "passed": 14,
+      "failed": 1,
+      "errors": 0
+    },
+    "strategy_builder": {
+      "passed": 12,
+      "failed": 0,
+      "errors": 0
+    },
+    "execution": {
+      "passed": 16,
+      "failed": 0,
+      "errors": 0
+    },
+    "backtest": {
+      "passed": 1,
+      "failed": 0,
+      "errors": 0
+    },
+    "ai_ml": {
+      "passed": 13,
+      "failed": 0,
+      "errors": 0
+    },
+    "monitoring": {
+      "passed": 14,
+      "failed": 0,
+      "errors": 0
+    }
+  }
+}

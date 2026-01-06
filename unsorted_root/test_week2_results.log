@@ -1,0 +1,76 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.0.1, pluggy-1.6.0 -- /home/aarav/Unified-Dashboard/.venv_wsl2/bin/python3
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /home/aarav/Unified-Dashboard
+configfile: pytest.ini
+plugins: asyncio-1.3.0, locust-2.43.0, dash-3.3.0, cov-7.0.0, playwright-0.7.2, mock-3.15.1, hypothesis-6.148.9, anyio-4.12.0, base-url-2.1.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 22 items
+
+tests/e2e/test_week2_ui_ux.py::TestLoadingStates::test_skeleton_cards_present[chromium] FAILED [  4%]
+tests/e2e/test_week2_ui_ux.py::TestLoadingStates::test_loading_spinner_on_actions[chromium] PASSED [  9%]
+tests/e2e/test_week2_ui_ux.py::TestLoadingStates::test_no_layout_shift_during_load[chromium] PASSED [ 13%]
+tests/e2e/test_week2_ui_ux.py::TestTooltips::test_tooltip_appears_on_hover[chromium] PASSED [ 18%]
+tests/e2e/test_week2_ui_ux.py::TestTooltips::test_greek_tooltips_rich_content[chromium] PASSED [ 22%]
+tests/e2e/test_week2_ui_ux.py::TestTooltips::test_keyboard_shortcut_tooltips[chromium] FAILED [ 27%]
+tests/e2e/test_week2_ui_ux.py::TestTooltips::test_tooltip_accessibility[chromium] PASSED [ 31%]
+tests/e2e/test_week2_ui_ux.py::TestButtonStates::test_button_hover_state_changes[chromium] PASSED [ 36%]
+tests/e2e/test_week2_ui_ux.py::TestButtonStates::test_button_active_state_on_click[chromium] PASSED [ 40%]
+tests/e2e/test_week2_ui_ux.py::TestButtonStates::test_disabled_buttons_no_interaction[chromium] PASSED [ 45%]
+tests/e2e/test_week2_ui_ux.py::TestButtonStates::test_button_focus_ring[chromium] PASSED [ 50%]
+tests/e2e/test_week2_ui_ux.py::TestCSSAnimations::test_fade_in_animation[chromium] PASSED [ 54%]
+tests/e2e/test_week2_ui_ux.py::TestCSSAnimations::test_shimmer_animation_on_skeletons[chromium] PASSED [ 59%]
+tests/e2e/test_week2_ui_ux.py::TestCSSAnimations::test_button_transition_duration[chromium] FAILED [ 63%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2Performance::test_page_load_still_fast[chromium] PASSED [ 68%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2Performance::test_no_css_animation_jank[chromium] PASSED [ 72%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2Performance::test_no_console_errors_with_enhancements[chromium] PASSED [ 77%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2VisualRegression::test_capture_week2_scanner[chromium] PASSED [ 81%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2VisualRegression::test_capture_week2_strategy[chromium] PASSED [ 86%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2VisualRegression::test_capture_week2_button_hover[chromium] PASSED [ 90%]
+tests/e2e/test_week2_ui_ux.py::TestWeek2VisualRegression::test_capture_week2_tooltip[chromium] PASSED [ 95%]
+tests/e2e/test_week2_ui_ux.py::test_week2_summary[chromium] PASSED       [100%]
+
+=================================== FAILURES ===================================
+___________ TestLoadingStates.test_skeleton_cards_present[chromium] ____________
+tests/e2e/test_week2_ui_ux.py:66: in test_skeleton_cards_present
+    assert dashboard_page.locator("[id$='-workspace']").is_visible()
+E   assert False
+E    +  where False = is_visible()
+E    +    where is_visible = <Locator frame=<Frame name= url='http://localhost:8053/'> selector="[id$='-workspace']">.is_visible
+E    +      where <Locator frame=<Frame name= url='http://localhost:8053/'> selector="[id$='-workspace']"> = locator("[id$='-workspace']")
+E    +        where locator = <Page url='http://localhost:8053/'>.locator
+____________ TestTooltips.test_keyboard_shortcut_tooltips[chromium] ____________
+tests/e2e/test_week2_ui_ux.py:172: in test_keyboard_shortcut_tooltips
+    if cmd_button.is_visible():
+       ^^^^^^^^^^^^^^^^^^^^^^^
+../.venv_wsl2/lib/python3.12/site-packages/playwright/sync_api/_generated.py:17228: in is_visible
+    self._sync(self._impl_obj.is_visible(timeout=timeout))
+../.venv_wsl2/lib/python3.12/site-packages/playwright/_impl/_locator.py:513: in is_visible
+    return await self._frame.is_visible(
+../.venv_wsl2/lib/python3.12/site-packages/playwright/_impl/_frame.py:408: in is_visible
+    return await self._channel.send(
+../.venv_wsl2/lib/python3.12/site-packages/playwright/_impl/_connection.py:69: in send
+    return await self._connection.wrap_api_call(
+../.venv_wsl2/lib/python3.12/site-packages/playwright/_impl/_connection.py:559: in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+E   playwright._impl._errors.Error: Locator.is_visible: Unexpected token "=" while parsing css selector "#command-palette-trigger, text=/⌘K/". Did you mean to CSS.escape it?
+E   Call log:
+E       - checking visibility of #command-palette-trigger, text=/⌘K/
+_________ TestCSSAnimations.test_button_transition_duration[chromium] __________
+tests/e2e/test_week2_ui_ux.py:320: in test_button_transition_duration
+    assert "0.2s" in transition or "200ms" in transition or len(transition) > 10
+E   AssertionError: assert ('0.2s' in '0.15s' or '200ms' in '0.15s' or 5 > 10)
+E    +  where 5 = len('0.15s')
+=========================== short test summary info ============================
+FAILED tests/e2e/test_week2_ui_ux.py::TestLoadingStates::test_skeleton_cards_present[chromium] - assert False
+ +  where False = is_visible()
+ +    where is_visible = <Locator frame=<Frame name= url='http://localhost:8053/'> selector="[id$='-workspace']">.is_visible
+ +      where <Locator frame=<Frame name= url='http://localhost:8053/'> selector="[id$='-workspace']"> = locator("[id$='-workspace']")
+ +        where locator = <Page url='http://localhost:8053/'>.locator
+FAILED tests/e2e/test_week2_ui_ux.py::TestTooltips::test_keyboard_shortcut_tooltips[chromium] - playwright._impl._errors.Error: Locator.is_visible: Unexpected token "=" while parsing css selector "#command-palette-trigger, text=/⌘K/". Did you mean to CSS.escape it?
+Call log:
+    - checking visibility of #command-palette-trigger, text=/⌘K/
+FAILED tests/e2e/test_week2_ui_ux.py::TestCSSAnimations::test_button_transition_duration[chromium] - AssertionError: assert ('0.2s' in '0.15s' or '200ms' in '0.15s' or 5 > 10)
+ +  where 5 = len('0.15s')
+======================== 3 failed, 19 passed in 46.90s =========================

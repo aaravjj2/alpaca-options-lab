@@ -1,0 +1,759 @@
+nohup: ignoring input
+WARNING:financial_dashboard.engines.news.hybrid_client:📊 HeadlineSentimentAnalyzer: No NLP library, using keyword-based
+📁 Loading environment from: /home/aarav/alpaca-options-lab/.env
+📁 Loading environment from: /home/aarav/alpaca-options-lab/keys.env
+🔑 Loaded 50 environment variables
+🔑 Using ALPACA2 key: PKLYVWGC...
+📡 Data Sources: Finnhub ✅ | NewsAPI ✅ | FinViz ✅
+🎛️ Using Consolidated 4-Tab Layout
+ℹ️  [90m[01:22:52.473][0m [32m[INFO    ][0m [34m[root                ][0m 📋 System logger initialized: /home/aarav/alpaca-options-lab/financial_dashboard/reports/logs/system.log
+ℹ️  [90m[01:22:52.474][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔬 Running Golden Vector startup checks...
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════ GOLDEN VECTORS ═══════════════
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_CALL: 10.4506 (expected 10.4506, diff=0.000016)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_PUT: 5.5735 (expected 5.5735, diff=0.000026)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ITM_CALL: 17.6630 (expected 17.6630, diff=0.000046)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_OTM_CALL: 5.0912 (expected 5.0912, diff=0.000022)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ PUT_CALL_PARITY: 4.8771 (expected 4.8771, diff=0.000042)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ ZERO_VOL_ITM: 10.0000 (expected 10.0000, diff=0.000000)
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════════════════════════════════════
+ℹ️  [90m[01:22:52.475][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Math Integrity: PASS (6/6 tests passed)
+
+📋 Registering Callbacks...
+  ✅ Base callbacks registered
+ℹ️  [90m[01:22:52.520][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ AI Automation callbacks registered (100+ improvements)
+ℹ️  [90m[01:22:52.521][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Enhanced callbacks registered successfully
+  ✅ Enhanced callbacks registered
+ℹ️  [90m[01:22:52.524][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ System status callbacks registered
+  ✅ System status callbacks registered
+ℹ️  [90m[01:22:52.526][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Strategy Engine callbacks registered
+  ✅ Strategy engine callbacks registered
+  ⚠️ ML Forecast: No module named 'engines.ml'
+  ⚠️ Trade Ops: No module named 'engines.execution'
+  ✅ Phase 3 callbacks registered
+  ✅ Phase 3 extra callbacks registered
+  ✅ Deep-Tech Stack callbacks registered
+  ✅ Research Lab callbacks registered
+DEBUG: Loading callbacks.py from /home/aarav/alpaca-options-lab/financial_dashboard/callback_registry.py
+ℹ️  [90m[01:22:52.528][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m UX callbacks registered successfully
+  ✅ UX callbacks registered
+  ✅ Command Palette callbacks registered
+ℹ️  [90m[01:22:52.531][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Scanner workspace callbacks registered
+  ✅ Scanner Workspace callbacks registered
+  ✅ Options Bots callbacks registered
+
+🔧 Applying Production Enhancements...
+ℹ️  [90m[01:22:52.532][0m [32m[INFO    ][0m [34m[src.bots.enhanced_bo][0m ✅ Enhanced bot callbacks registered
+  ✅ Enhanced bot system integrated
+ℹ️  [90m[01:22:52.532][0m [32m[INFO    ][0m [34m[src.ui.callbacks.enh][0m ✅ Enhanced UI callbacks registered
+ℹ️  [90m[01:22:52.532][0m [32m[INFO    ][0m [34m[src.ui.components.ev][0m [SYSTEM] CallbackSystem: Enhanced UI callbacks registered
+  ✅ Enhanced UI callbacks registered
+  ✅ Health monitoring enabled
+
+📰 News Client: HybridNewsClient
+
+🔬 Running Golden Vector Tests...
+ℹ️  [90m[01:22:52.533][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔬 Running Golden Vector startup checks...
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════ GOLDEN VECTORS ═══════════════
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_CALL: 10.4506 (expected 10.4506, diff=0.000016)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ATM_PUT: 5.5735 (expected 5.5735, diff=0.000026)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_ITM_CALL: 17.6630 (expected 17.6630, diff=0.000046)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ BS_OTM_CALL: 5.0912 (expected 5.0912, diff=0.000022)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ PUT_CALL_PARITY: 4.8771 (expected 4.8771, diff=0.000042)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m   ✅ ZERO_VOL_ITM: 10.0000 (expected 10.0000, diff=0.000000)
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ═══════════════════════════════════════════════
+ℹ️  [90m[01:22:52.534][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Math Integrity: PASS (6/6 tests passed)
+
+╔══════════════════════════════════════════════════════════════╗
+║            🦙 ALPACA OPTIONS LAB - STARTING UP 🦙              ║
+╠══════════════════════════════════════════════════════════════╣
+║  URL:     http://localhost:8053                              ║
+║  Host:    0.0.0.0                                            ║
+║  Debug:   False                                            ║
+╠══════════════════════════════════════════════════════════════╣
+║  WORKSPACES:                                                 ║
+║    📡 Scanner  - Sentiment & News Feeds                      ║
+║    📊 Strategy - Options Chain & Greeks                      ║
+║    ⚙️  Command  - Positions & Risk                           ║
+║    🔧 Admin    - System Health & Logs                        ║
+╠══════════════════════════════════════════════════════════════╣
+║  FEATURES:                                                   ║
+║    • Real-time Options Chain Viewer                          ║
+║    • Greeks Calculator & IV Surface                          ║
+║    • Strategy Builder (Iron Condor, Spreads)                 ║
+║    • AI-Powered Recommendations                              ║
+║    • ML Price & Volatility Forecasting                       ║
+║    • Risk Management & Position Tracking                     ║
+║    • Self-Healing Data Layer (Circuit Breakers)              ║
+╠══════════════════════════════════════════════════════════════╣
+║  KEYBOARD SHORTCUTS:                                         ║
+║    Ctrl+K     - Command Palette                              ║
+║    Ctrl+1-4   - Switch Workspaces                            ║
+║    Ctrl+R     - Refresh Data                                 ║
+║    ?          - Show Help                                    ║
+╚══════════════════════════════════════════════════════════════╝
+
+Dash is running on http://0.0.0.0:8053/
+
+ℹ️  [90m[01:22:52.535][0m [32m[INFO    ][0m [34m[dash.dash           ][0m Dash is running on http://0.0.0.0:8053/
+
+ * Serving Flask app 'run'
+ * Debug mode: off
+ℹ️  [90m[01:22:52.540][0m [32m[INFO    ][0m [34m[werkzeug            ][0m [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8053
+ * Running on http://172.23.87.119:8053
+ℹ️  [90m[01:22:52.541][0m [32m[INFO    ][0m [34m[werkzeug            ][0m [33mPress CTRL+C to quit[0m
+❌ [90m[01:22:53.146][0m [31m[ERROR   ][0m [34m[run                 ][0m [31mException on /scanner [GET][0m
+ℹ️  [90m[01:22:53.148][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "[35m[1mGET /scanner HTTP/1.1[0m" 500 -
+ℹ️  [90m[01:22:53.152][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET /strategy HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.154][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET /ml_integration_lab HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.156][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.760][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET /scanner HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.763][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET /strategy HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.765][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET /ml_integration_lab HTTP/1.1" 200 -
+ℹ️  [90m[01:22:53.767][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:53] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[01:22:54.466][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:54.732][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:54.733][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:54.764][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:56.161][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:56.799][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:57.053][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:57.055][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:57.056][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:57.847][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:57] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[01:22:58.178][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:59.121][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:59.389][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:59.389][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:22:59.391][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:22:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:00.184][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:01.452][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:01.718][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:01.723][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:01.724][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:02.200][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:03.784][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:04.052][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:04.055][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:04.055][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:04.214][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:06.096][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:06.361][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:06.369][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:06.370][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:06.372][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:08.108][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:08.700][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:08.701][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:08.702][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:08.703][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:10.122][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:11.021][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:11.025][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:11.029][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:11.029][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:12.134][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:12] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:13.350][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:13.351][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:13.352][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:13.353][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:14.015][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "GET / HTTP/1.1" 200 -
+ℹ️  [90m[01:23:14.330][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/alpaca_ui.css?m=1767417665.0359454 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.349][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/alpaca_pro_theme.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.350][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/chat.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.350][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/01_improvements.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.351][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/00_light_theme.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.352][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/command_center.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.645][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/custom.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.661][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/force_render.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.662][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/graph_line_fix.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.664][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/market_forecast_custom.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.665][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/light_theme.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.666][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/market_forecast_table.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.967][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/market_trends_force_black.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.969][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/market_trends_override.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.970][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/market_trends_table.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.971][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/portfolio_fix.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.973][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/react_error_fix.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:14.974][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:14] "[36mGET /assets/css/research_lab_fix.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.281][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/lightweight-charts.js?m=1767375054.9265485 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.282][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/css/zz_ultimate_fix.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.282][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/css/z_market_trends_override.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.283][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/render_tv_chart.js?m=1767415372.9009833 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.284][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/css/zzz_custom_overrides.css?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.285][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/tradingview_fallback.js?m=1767514987.719248 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.591][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/accessibility_fixes.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.592][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/02_improvements.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.593][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/analysis_hub_tab_fix.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.597][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/compat_legacy_ids.js?m=1767417665.0359454 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.597][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/analysis_tab_diag.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.598][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/chat_color_diagnostic.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.906][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/e2e_chat_toggle.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.907][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/connection_monitor.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.909][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/ensure_test_ids.js?m=1767417665.0359454 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/force_callback_trigger.js?m=1767675854.34389 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.911][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/error_handler.js?m=1767367917.6562319 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:15.912][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:15] "[36mGET /assets/js/force_trends_inline_styles.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.227][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/hotkeys.js?m=1767417129.3109882 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.229][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/research_lab_tab_fix.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.230][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/inject_prices.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.230][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/portfolio_tab_fix.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.231][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/pa_calc_results.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.231][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/market_trends_tab_sentinel.js?m=1767336880.7142189 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.544][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/suppress_duplicate_warnings.js?m=1767367917.6562319 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.545][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/table_paste.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.546][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/test_helpers.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.549][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/unhide_pa_calc.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.550][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/tvlwc_fix.js?m=1767367917.6562319 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.550][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "[36mGET /assets/js/universal_search.js?m=1767336880.7179472 HTTP/1.1[0m" 304 -
+ℹ️  [90m[01:23:16.862][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:16.870][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:16.871][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:16.874][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:16.875][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:17.045][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:17] "GET /_dash-layout HTTP/1.1" 200 -
+ℹ️  [90m[01:23:17.169][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:17] "GET /_dash-dependencies HTTP/1.1" 200 -
+ℹ️  [90m[01:23:17.190][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:17] "GET /assets/prices_weekly.json HTTP/1.1" 200 -
+ℹ️  [90m[01:23:17.191][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:17] "GET /assets/prices_monthly.json HTTP/1.1" 200 -
+DEBUG: enhanced_load_options triggered. n_clicks=1, n_intervals=0, ticker=SPY
+DEBUG: Fetching chain for SPY
+⚠️  [90m[01:23:18.336][0m [33m[WARNING ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca Options client not available in environment (OptionsHistoricalDataClient)
+ℹ️  [90m[01:23:18.337][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca returned None for SPY, falling back to yfinance
+ℹ️  [90m[01:23:18.337][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔄 Falling back to yfinance for SPY
+ℹ️  [90m[01:23:18.699][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.097][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 81 calls
+ℹ️  [90m[01:23:19.123][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 78 puts
+ℹ️  [90m[01:23:19.123][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Using yfinance data for SPY
+DEBUG: chain_data keys: dict_keys(['ticker', 'spot_price', 'expirations', 'calls', 'puts', 'error', 'source'])
+ℹ️  [90m[01:23:19.127][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "POST /_dash-update-component HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.174][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.192][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.193][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.196][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:19.198][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.037][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.304][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.522][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.534][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.535][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:21.536][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.059][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.641][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.857][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.863][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.864][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:23.866][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:25.077][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:25.978][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:26.254][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:26.254][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:26.255][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:26.256][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:27.084][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:28.311][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:28.564][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:28.585][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:28.586][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:28.587][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:28] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:29.089][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:30.628][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:30] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:30.882][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:30] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:30.883][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:30] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:30.899][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:30] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:30.899][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:30] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:31.095][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:32.962][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:33.221][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:33.222][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:33.223][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:33.224][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:33.226][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:33] "GET /api/options/ready HTTP/1.1" 200 -
+DEBUG: enhanced_load_options triggered. n_clicks=1, n_intervals=0, ticker=SPY
+DEBUG: Fetching chain for SPY
+⚠️  [90m[01:23:33.639][0m [33m[WARNING ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca Options client not available in environment (OptionsHistoricalDataClient)
+ℹ️  [90m[01:23:33.640][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca returned None for SPY, falling back to yfinance
+ℹ️  [90m[01:23:33.640][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔄 Falling back to yfinance for SPY
+ℹ️  [90m[01:23:34.224][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 81 calls
+ℹ️  [90m[01:23:34.249][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 78 puts
+ℹ️  [90m[01:23:34.249][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Using yfinance data for SPY
+DEBUG: chain_data keys: dict_keys(['ticker', 'spot_price', 'expirations', 'calls', 'puts', 'error', 'source'])
+ℹ️  [90m[01:23:34.254][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:34] "POST /_dash-update-component HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.292][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.542][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.551][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.551][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.552][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:35.553][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.605][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.859][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.859][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.860][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.886][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:37.888][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:39.937][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:40.167][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:40.170][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:40.171][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:40.182][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:40.214][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.262][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.500][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.501][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.504][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.506][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:42.507][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:42] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.589][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.826][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.832][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.833][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.834][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:44.834][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:44] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:46.906][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:47.137][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:47.152][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:47.155][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:47.157][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:47.158][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:48.909][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:49.456][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:49.467][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:49.468][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:49.471][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:49.472][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:50.938][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:51.810][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:51.827][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:51.830][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:51.832][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:51.833][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:52.964][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.138][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.163][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.167][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.168][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.168][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:54.977][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.464][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.501][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.506][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.507][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.507][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:56.995][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:58.796][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:58.831][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:58.836][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:58.837][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:58.838][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:23:59.046][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:23:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:00.810][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:01.165][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:01.168][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:01.169][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:01.171][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:01.379][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:02.826][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:03.498][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:03.498][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:03.499][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:03.502][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:03.709][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:04.840][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:05.831][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:05.832][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:05.833][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:05.834][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:06.023][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:06.850][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.164][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.165][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.166][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.169][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.344][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:08.865][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.493][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.494][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.494][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.495][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.693][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:10.882][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:10] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:12.832][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:12] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:12.833][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:12] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:12.834][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:12] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:12.835][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:12] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:13.029][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:13.076][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:14.838][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:14] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:15.155][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:15.157][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:15.158][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:15] "GET /api/options/ready HTTP/1.1" 200 -
+DEBUG: enhanced_load_options triggered. n_clicks=1, n_intervals=0, ticker=SPY
+DEBUG: Fetching chain for SPY
+ℹ️  [90m[01:24:15.353][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:15.403][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:15] "GET /api/options/ready HTTP/1.1" 200 -
+⚠️  [90m[01:24:15.410][0m [33m[WARNING ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca Options client not available in environment (OptionsHistoricalDataClient)
+ℹ️  [90m[01:24:15.411][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca returned None for SPY, falling back to yfinance
+ℹ️  [90m[01:24:15.411][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔄 Falling back to yfinance for SPY
+ℹ️  [90m[01:24:16.082][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 81 calls
+ℹ️  [90m[01:24:16.107][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 78 puts
+ℹ️  [90m[01:24:16.107][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Using yfinance data for SPY
+DEBUG: chain_data keys: dict_keys(['ticker', 'spot_price', 'expirations', 'calls', 'puts', 'error', 'source'])
+ℹ️  [90m[01:24:16.111][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:16] "POST /_dash-update-component HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.167][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.418][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.487][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.489][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.491][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:17.683][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:19.177][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:19.755][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:19.828][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:19.829][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:19.829][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:20.014][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:21.213][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:22.110][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:22.177][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:22.178][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:22.179][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:22.362][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:23.240][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:24.447][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:24.513][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:24.515][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:24.516][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:24.692][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:25.260][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:26.783][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:26.847][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:26.848][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:26.848][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:26] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:27.015][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:27.269][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.121][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.175][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.175][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.175][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.352][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:29.369][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.136][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.503][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.506][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.506][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.670][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:31.686][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:33.153][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:33.821][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:33.823][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:33.824][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:33.997][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:34.012][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:35.163][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:36.133][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:36.136][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:36.136][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:36.311][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:36.329][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:37.177][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:38.458][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:38] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:38.462][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:38] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:38.463][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:38] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:38.626][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:38] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:38.658][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:38] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:39.189][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:40.787][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:40.788][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:40.790][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:40.936][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:40.981][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:40] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:41.205][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.099][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.101][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.101][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.260][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.308][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:43.362][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.108][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.426][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.426][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.592][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.642][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:45.688][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.436][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.687][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.755][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.756][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.917][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:47.967][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:49.447][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:50.029][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:50.092][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:50.094][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:50.253][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:50.284][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:51.482][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:52.371][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:52.422][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:52.423][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:52.589][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:52.621][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:52] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:53.506][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:54.710][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:54.747][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:54.748][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:54.925][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:54.957][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:54] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:55.523][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.079][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.080][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.248][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.280][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:57.546][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.381][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.398][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.399][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.568][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.602][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:24:59.632][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:24:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.395][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.729][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.730][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.896][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.927][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:01.962][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:03.408][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:04.060][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:04.061][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:04.227][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:04.261][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:04.293][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:05.422][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:06.391][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:06.392][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:06.541][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:06.590][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:06.629][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:07.436][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:07] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:08.720][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:08.722][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:08.870][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:08.918][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:08.952][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:08] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:09.446][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.050][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.051][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.198][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.248][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.280][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:11.447][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.375][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.375][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.525][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.574][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.608][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:13.640][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.387][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.695][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.840][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.889][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.928][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:15.959][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:17.700][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:17.964][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:18.015][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:18.163][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:18.213][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:18.244][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:19.710][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:20.311][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:20.366][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:20.498][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:20.564][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:20.565][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:21.748][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:22.640][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:22.705][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:22.837][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:22.904][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:22.907][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:22] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:23.774][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:24.977][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:24] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:25.043][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:25.174][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:25.247][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:25.248][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:25.794][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.312][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.380][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.513][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.564][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.564][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:27.812][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:27] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.630][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.711][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.845][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.898][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.900][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:29.901][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:29] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:31.634][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:31] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:32.044][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:32.161][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:32.213][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:32.215][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:32.215][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:32] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:33.641][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:33] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:34.375][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:34.491][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:34.544][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:34.545][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:34.545][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:34] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:35.655][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:35] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:36.688][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:36.807][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:36.871][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:36.874][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:36.875][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:36] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:37.668][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:37] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.018][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.118][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.186][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.189][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.190][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:39.682][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:39] "GET /api/options/ready HTTP/1.1" 200 -
+❌ [90m[01:25:40.602][0m [31m[ERROR   ][0m [34m[run                 ][0m [31mException on /_dash-update-component [POST][0m
+ℹ️  [90m[01:25:40.604][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:40] "[35m[1mPOST /_dash-update-component HTTP/1.1[0m" 500 -
+ℹ️  [90m[01:25:41.347][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:41.445][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:41.516][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:41.517][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:41.518][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:41.693][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:41] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.673][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.764][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.836][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.838][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.838][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:43.939][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:43] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:45.686][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:45] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:46.087][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:46.172][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:46.172][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:46.174][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:46.267][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:46] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:47.696][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:47] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:48.412][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:48.498][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:48.500][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:48.501][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:48.596][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:48] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:49.710][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:49] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:50.767][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:50.833][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:50.835][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:50.835][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:50.951][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:50] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:51.752][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:51] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.091][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.174][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.176][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.177][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.290][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:53.768][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:53] "GET /api/options/ready HTTP/1.1" 200 -
+DEBUG: enhanced_load_options triggered. n_clicks=1, n_intervals=0, ticker=SPY
+DEBUG: Fetching chain for SPY
+⚠️  [90m[01:25:54.994][0m [33m[WARNING ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca Options client not available in environment (OptionsHistoricalDataClient)
+ℹ️  [90m[01:25:54.995][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ⚠️ Alpaca returned None for SPY, falling back to yfinance
+ℹ️  [90m[01:25:54.995][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m 🔄 Falling back to yfinance for SPY
+ℹ️  [90m[01:25:55.109][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:55.494][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:55.499][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:55.499][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:55.628][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:55.797][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 81 calls
+ℹ️  [90m[01:25:55.835][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Calculated real Greeks for 78 puts
+ℹ️  [90m[01:25:55.836][0m [32m[INFO    ][0m [34m[financial_dashboard.][0m ✅ Using yfinance data for SPY
+DEBUG: chain_data keys: dict_keys(['ticker', 'spot_price', 'expirations', 'calls', 'puts', 'error', 'source'])
+ℹ️  [90m[01:25:55.840][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:55] "POST /_dash-update-component HTTP/1.1" 200 -
+ℹ️  [90m[01:25:56.089][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:56] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:57.435][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:57.689][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:57.821][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:57.826][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:57.827][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:57] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:58.105][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:58] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:25:59.757][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:25:59] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:00.010][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:00.023][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:00.159][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:00.161][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:00.161][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:00] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:01.769][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:01] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:02.328][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:02.342][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:02.476][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:02.477][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:02.478][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:02] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:03.785][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:03] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:04.651][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:04.653][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:04.802][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:04.803][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:04.806][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:04] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:05.797][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:05] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:06.996][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:06.997][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:06] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:07.123][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:07] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:07.124][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:07] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:07.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:07] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:07.811][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:07] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.327][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.327][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.439][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.444][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.444][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:09.816][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:09] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.657][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.658][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.772][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.777][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.778][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:11.917][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:11] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:13.656][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:13.978][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:13] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:14.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:14] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:14.125][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:14] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:14.130][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:14] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:14.225][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:14] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:15.656][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:15] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:16.300][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:16.448][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:16.448][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:16.450][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:16.537][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:16] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:17.666][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:17] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:18.622][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:18.770][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:18.772][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:18.775][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:18.852][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:18] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:19.670][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:19] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:20.961][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:20] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:21.118][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:21.123][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:21.124][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:21.235][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:21.705][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:21] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.316][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.465][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.470][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.471][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.567][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:23.732][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:23] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.662][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.813][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.814][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.815][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.914][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:25.915][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:25] "GET /api/options/ready HTTP/1.1" 200 -
+ℹ️  [90m[01:26:27.681][0m [32m[INFO    ][0m [34m[werkzeug            ][0m 127.0.0.1 - - [06/Jan/2026 01:26:27] "GET /api/options/ready HTTP/1.1" 200 -

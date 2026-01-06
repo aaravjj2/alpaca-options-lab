@@ -1,0 +1,183 @@
+{
+  "timestamp": "2026-01-02T23:36:34.797895",
+  "base_url": "http://localhost:8053",
+  "tests": [
+    {
+      "name": "Dashboard Load",
+      "passed": true,
+      "error": null,
+      "latency_ms": 4029
+    },
+    {
+      "name": "Initial Page Elements",
+      "passed": true,
+      "checks": [
+        {
+          "name": "Body exists",
+          "passed": true
+        },
+        {
+          "name": "Ticker Input",
+          "passed": true,
+          "selector": "#alpaca-ticker-input"
+        },
+        {
+          "name": "Load Chain Button",
+          "passed": true,
+          "selector": "#alpaca-load-button"
+        },
+        {
+          "name": "Main Workspace Tabs",
+          "passed": true,
+          "selector": "#main-workspace-tabs"
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "Hype Gauges",
+      "passed": true,
+      "details": {
+        "container_exists": true,
+        "gauge_count": 4
+      },
+      "error": null
+    },
+    {
+      "name": "TradingView Chart",
+      "passed": true,
+      "details": {
+        "container_selector": "#scanner-tv-chart-container",
+        "container_exists": true,
+        "canvas_exists": true,
+        "canvas_size": "676x422",
+        "screenshot": "tv_chart_area.png"
+      },
+      "error": null
+    },
+    {
+      "name": "Symbol Buttons",
+      "passed": false,
+      "details": [
+        {
+          "symbol": "NVDA",
+          "exists": false
+        },
+        {
+          "symbol": "TSLA",
+          "exists": false
+        },
+        {
+          "symbol": "SPY",
+          "exists": false
+        },
+        {
+          "symbol": "GLD",
+          "exists": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "name": "Tab Navigation",
+      "passed": true,
+      "tabs_tested": [
+        {
+          "tab": "Scanner",
+          "clicked": true
+        },
+        {
+          "tab": "Strategy",
+          "clicked": true
+        },
+        {
+          "tab": "Command",
+          "clicked": true
+        },
+        {
+          "tab": "Admin",
+          "clicked": true
+        }
+      ],
+      "error": null
+    }
+  ],
+  "summary": {
+    "total_tests": 6,
+    "passed": 5,
+    "failed": 1,
+    "errors": []
+  },
+  "performance": {
+    "page_load_ms": 4029,
+    "total_time_ms": 11025
+  },
+  "console_logs": [
+    {
+      "type": "log",
+      "text": "\ud83d\udcc8 TVLWC Error Suppressor initialized"
+    },
+    {
+      "type": "log",
+      "text": "\ud83d\udcc8 Triggering Custom TV Chart Render... [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object]"
+    },
+    {
+      "type": "log",
+      "text": "\ud83d\udcc8 Rendering TV Chart manually with 412 points"
+    }
+  ],
+  "console_errors": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "TypeError: chart.addCandlestickSeries is not a function\n    at Object.render_chart (http://localhost:8053/assets/render_tv_chart.js?m=1767374715.6409833:62:41)\n    at ns.8f1a35b1f7e057d8c421a3b1776fe5d98f13e18df6bcc668ee6f108ba6b385f7 (http://localhost:8053/:109:50)\n    at http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:145791\n    at Generator.<anonymous> (http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:139055)\n    at Generator.next (http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:139905)\n    at $a (http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:140088)\n    at u (http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:140292)\n    at http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:140353\n    at new Promise (<anonymous>)\n    at http://localhost:8053/_dash-component-suites/dash/dash-renderer/build/dash_renderer.v3_3_0m1764481443.min.js:2:140232"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 403 ()"
+    }
+  ]
+}

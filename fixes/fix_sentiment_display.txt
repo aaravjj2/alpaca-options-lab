@@ -1,0 +1,31 @@
+
+# Add to scanner workspace layout
+
+html.Div(id='scanner-sentiment-display', children=[
+    html.H5("Sentiment", style={'color': COLORS['text']}),
+    html.P(id='scanner-sentiment-text', children="--", style={'fontSize': '18px', 'fontWeight': 'bold'}),
+    html.P(id='scanner-sentiment-score', children="Score: --", style={'fontSize': '14px', 'color': COLORS['text_muted']})
+], style={'padding': '15px', 'backgroundColor': COLORS['card_bg'], 'borderRadius': '8px'})
+
+# Add callback
+@callback(
+    [Output('scanner-sentiment-text', 'children'),
+     Output('scanner-sentiment-text', 'style'),
+     Output('scanner-sentiment-score', 'children')],
+    [Input('scanner-sentiment-data', 'data')],
+    prevent_initial_call=True
+)
+def update_sentiment_display(sentiment_data):
+    if not sentiment_data:
+        return "--", {'fontSize': '18px', 'fontWeight': 'bold', 'color': COLORS['text_muted']}, "Score: --"
+    
+    label = sentiment_data.get('label', 'Neutral')
+    score = sentiment_data.get('score', 0)
+    
+    color = COLORS['bullish'] if label == 'Bullish' else (COLORS['bearish'] if label == 'Bearish' else COLORS['neutral'])
+    
+    return (
+        label,
+        {'fontSize': '18px', 'fontWeight': 'bold', 'color': color},
+        f"Score: {score:.2f}"
+    )
